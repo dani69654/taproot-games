@@ -16,6 +16,9 @@
 # production
 /build
 
+# persistenza partite (regtest)
+.data
+
 # misc
 .DS_Store
 *.pem
